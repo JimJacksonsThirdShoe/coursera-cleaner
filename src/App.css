@@ -1,0 +1,112 @@
+body {
+  background: #f3f6fa;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  text-align: center;
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #333;
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+textarea {
+  width: 90%;
+  height: 130px;
+  margin-top: 10px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  resize: vertical;
+  transition: all 0.2s ease;
+}
+
+textarea:focus {
+  border-color: #4caf50;
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+}
+
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.clean-btn,
+.clear-btn,
+.copy-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  font-size: 0.95rem;
+}
+
+.clean-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.clean-btn:hover {
+  background-color: #2e7d32;
+}
+
+.clear-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.clear-btn:hover {
+  background-color: #c62828;
+}
+
+.copy-btn {
+  display: block;
+  margin: 15px auto 0 auto;
+  background-color: #2196f3;
+  color: white;
+}
+
+.copy-btn:hover {
+  background-color: #1565c0;
+}
+
+h2 {
+  margin-top: 25px;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .App {
+    width: 95%;
+    padding: 20px;
+  }
+
+  textarea {
+    width: 100%;
+    height: 100px;
+  }
+}
